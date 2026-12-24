@@ -1,0 +1,54 @@
+name: deploy
+
+# Cek dan build dulu, lalu kirim ke server. Pull request hanya dicek.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: ${{ github.ref == 'refs/heads/main' && 'production' || github.ref }}
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm audit --audit-level=high
+
+      - name: Build
+        # Alamat API ditanam ke dalam hasil build, jadi harus benar di sini.
+        run: |
+          if [ "$GITHUB_REF" = refs/heads/main ] && [ -z "$VITE_API_URL" ]; then
+            echo '::error::Isi variable VITE_API_URL di Settings > Secrets and variables > Actions.'
+            exit 1
+          fi
+          npm run build
+        env:
+          VITE_API_URL: ${{ vars.VITE_API_URL }}
+
+      - name: Send release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.DEPLOY_HOST != ''
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          HOST: ${{ vars.DEPLOY_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          (umask 077; printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy)
+          tar -czf /tmp/release.tar.gz -C dist .
+          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes "portfolioweb@$HOST" "$GITHUB_SHA" < /tmp/release.tar.gz
