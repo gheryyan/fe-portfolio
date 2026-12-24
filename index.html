@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gheryyan Washesya Syagara · Software &amp; Security</title>
+    <meta
+      name="description"
+      content="Portfolio of Gheryyan Washesya Syagara, a Computer Science graduate working on software development and cybersecurity."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      // Set theme and language before first paint so nothing flashes or is
+      // announced in the wrong language.
+      (function () {
+        var theme = null, lang = null;
+        try { theme = localStorage.getItem("theme"); lang = localStorage.getItem("lang"); } catch (e) {}
+        theme = theme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        if (lang !== "en" && lang !== "id") lang = /^id/i.test(navigator.language || "") ? "id" : "en";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.lang = lang;
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

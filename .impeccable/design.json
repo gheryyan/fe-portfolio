@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T15:00:31.749Z",
+  "title": "Design System: gheryyan.dev",
+  "extensions": {
+    "colorMeta": {
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(16% 0.004 265)",
+        "tonalRamp": [
+          "oklch(15% 0.002 265)",
+          "oklch(25% 0.002 265)",
+          "oklch(35% 0.006 265)",
+          "oklch(48% 0.006 265)",
+          "oklch(60% 0.006 265)",
+          "oklch(72% 0.006 265)",
+          "oklch(84% 0.006 265)",
+          "oklch(95% 0.002 265)"
+        ]
+      },
+      "graphite-raised": {
+        "role": "neutral",
+        "displayName": "Graphite Raised",
+        "canonical": "oklch(20% 0.005 255)",
+        "tonalRamp": [
+          "oklch(15% 0.002 255)",
+          "oklch(25% 0.002 255)",
+          "oklch(35% 0.006 255)",
+          "oklch(48% 0.006 255)",
+          "oklch(60% 0.006 255)",
+          "oklch(72% 0.006 255)",
+          "oklch(84% 0.006 255)",
+          "oklch(95% 0.002 255)"
+        ]
+      },
+      "graphite-rule": {
+        "role": "neutral",
+        "displayName": "Graphite Rule",
+        "canonical": "oklch(28% 0.007 255)",
+        "tonalRamp": [
+          "oklch(15% 0.003 255)",
+          "oklch(25% 0.003 255)",
+          "oklch(35% 0.007 255)",
+          "oklch(48% 0.007 255)",
+          "oklch(60% 0.007 255)",
+          "oklch(72% 0.007 255)",
+          "oklch(84% 0.007 255)",
+          "oklch(95% 0.003 255)"
+        ]
+      },
+      "graphite-rule-strong": {
+        "role": "neutral",
+        "displayName": "Graphite Rule, strong",
+        "canonical": "oklch(50% 0.012 260)",
+        "tonalRamp": [
+          "oklch(15% 0.005 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(35% 0.012 260)",
+          "oklch(48% 0.012 260)",
+          "oklch(60% 0.012 260)",
+          "oklch(72% 0.012 260)",
+          "oklch(84% 0.012 260)",
+          "oklch(95% 0.005 260)"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone",
+        "canonical": "oklch(94% 0.006 95)",
+        "tonalRamp": [
+          "oklch(15% 0.003 95)",
+          "oklch(25% 0.003 95)",
+          "oklch(35% 0.008 95)",
+          "oklch(48% 0.008 95)",
+          "oklch(60% 0.008 95)",
+          "oklch(72% 0.008 95)",
+          "oklch(84% 0.008 95)",
+          "oklch(95% 0.003 95)"
+        ]
+      },
+      "bone-dim": {
+        "role": "neutral",
+        "displayName": "Bone Dim",
+        "canonical": "oklch(72% 0.007 260)",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.003 260)",
+          "oklch(35% 0.008 260)",
+          "oklch(48% 0.008 260)",
+          "oklch(60% 0.008 260)",
+          "oklch(72% 0.008 260)",
+          "oklch(84% 0.008 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "signal-amber": {
+        "role": "primary",
+        "displayName": "Signal Amber",
+        "canonical": "oklch(78% 0.15 70)",
+        "tonalRamp": [
+          "oklch(15% 0.060 70)",
+          "oklch(25% 0.060 70)",
+          "oklch(35% 0.150 70)",
+          "oklch(48% 0.150 70)",
+          "oklch(60% 0.150 70)",
+          "oklch(72% 0.150 70)",
+          "oklch(84% 0.150 70)",
+          "oklch(95% 0.060 70)"
+        ]
+      },
+      "signal-amber-bright": {
+        "role": "primary",
+        "displayName": "Signal Amber, bright",
+        "canonical": "oklch(83% 0.13 75)",
+        "tonalRamp": [
+          "oklch(15% 0.052 75)",
+          "oklch(25% 0.052 75)",
+          "oklch(35% 0.130 75)",
+          "oklch(48% 0.130 75)",
+          "oklch(60% 0.130 75)",
+          "oklch(72% 0.130 75)",
+          "oklch(84% 0.130 75)",
+          "oklch(95% 0.052 75)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(96% 0.007 90)",
+        "tonalRamp": [
+          "oklch(15% 0.003 90)",
+          "oklch(25% 0.003 90)",
+          "oklch(35% 0.008 90)",
+          "oklch(48% 0.008 90)",
+          "oklch(60% 0.008 90)",
+          "oklch(72% 0.008 90)",
+          "oklch(84% 0.008 90)",
+          "oklch(95% 0.003 90)"
+        ]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Paper Raised",
+        "canonical": "oklch(92.5% 0.01 90)",
+        "tonalRamp": [
+          "oklch(15% 0.004 90)",
+          "oklch(25% 0.004 90)",
+          "oklch(35% 0.010 90)",
+          "oklch(48% 0.010 90)",
+          "oklch(60% 0.010 90)",
+          "oklch(72% 0.010 90)",
+          "oklch(84% 0.010 90)",
+          "oklch(95% 0.004 90)"
+        ]
+      },
+      "paper-rule": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "oklch(87% 0.014 85)",
+        "tonalRamp": [
+          "oklch(15% 0.006 85)",
+          "oklch(25% 0.006 85)",
+          "oklch(35% 0.014 85)",
+          "oklch(48% 0.014 85)",
+          "oklch(60% 0.014 85)",
+          "oklch(72% 0.014 85)",
+          "oklch(84% 0.014 85)",
+          "oklch(95% 0.006 85)"
+        ]
+      },
+      "paper-rule-strong": {
+        "role": "neutral",
+        "displayName": "Paper Rule, strong",
+        "canonical": "oklch(62% 0.017 80)",
+        "tonalRamp": [
+          "oklch(15% 0.007 80)",
+          "oklch(25% 0.007 80)",
+          "oklch(35% 0.017 80)",
+          "oklch(48% 0.017 80)",
+          "oklch(60% 0.017 80)",
+          "oklch(72% 0.017 80)",
+          "oklch(84% 0.017 80)",
+          "oklch(95% 0.007 80)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(21% 0.004 270)",
+        "tonalRamp": [
+          "oklch(15% 0.002 270)",
+          "oklch(25% 0.002 270)",
+          "oklch(35% 0.005 270)",
+          "oklch(48% 0.005 270)",
+          "oklch(60% 0.005 270)",
+          "oklch(72% 0.005 270)",
+          "oklch(84% 0.005 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "ink-dim": {
+        "role": "neutral",
+        "displayName": "Ink Dim",
+        "canonical": "oklch(46% 0.012 265)",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(25% 0.005 265)",
+          "oklch(35% 0.012 265)",
+          "oklch(48% 0.012 265)",
+          "oklch(60% 0.012 265)",
+          "oklch(72% 0.012 265)",
+          "oklch(84% 0.012 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "signal-amber-deep": {
+        "role": "primary",
+        "displayName": "Signal Amber, deep",
+        "canonical": "oklch(52% 0.13 55)",
+        "tonalRamp": [
+          "oklch(15% 0.052 55)",
+          "oklch(25% 0.052 55)",
+          "oklch(35% 0.130 55)",
+          "oklch(48% 0.130 55)",
+          "oklch(60% 0.130 55)",
+          "oklch(72% 0.130 55)",
+          "oklch(84% 0.130 55)",
+          "oklch(95% 0.052 55)"
+        ]
+      },
+      "signal-amber-deeper": {
+        "role": "primary",
+        "displayName": "Signal Amber, deeper",
+        "canonical": "oklch(45% 0.11 55)",
+        "tonalRamp": [
+          "oklch(15% 0.044 55)",
+          "oklch(25% 0.044 55)",
+          "oklch(35% 0.110 55)",
+          "oklch(48% 0.110 55)",
+          "oklch(60% 0.110 55)",
+          "oklch(72% 0.110 55)",
+          "oklch(84% 0.110 55)",
+          "oklch(95% 0.044 55)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the home hero only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles on Projects, Certificates and Project detail."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings beside their two-digit index."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; project prose capped near 66ch."
+      },
+      "label": {
+        "displayName": "Label (Mono)",
+        "purpose": "Metadata, indexes, counts, tags, brand and tagline."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-arrive",
+        "value": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Hero name rise, section tick draw, image hover scale."
+      },
+      {
+        "name": "hero-rise",
+        "value": "900ms, 90ms stagger per word",
+        "purpose": "Name rises once on load to set the focal point."
+      },
+      {
+        "name": "tick-draw",
+        "value": "800ms, 100ms delay, once on enter",
+        "purpose": "Marks arrival at each section."
+      },
+      {
+        "name": "state-change",
+        "value": "200ms ease",
+        "purpose": "Hover, press and color transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-pair",
+        "value": "640px"
+      },
+      {
+        "name": "hero-split",
+        "value": "720px"
+      },
+      {
+        "name": "nav-inline",
+        "value": "760px"
+      },
+      {
+        "name": "doc-columns",
+        "value": "860px"
+      },
+      {
+        "name": "lead-split",
+        "value": "880px"
+      },
+      {
+        "name": "detail-split",
+        "value": "940px"
+      },
+      {
+        "name": "skills-three",
+        "value": "1000px"
+      },
+      {
+        "name": "cert-four",
+        "value": "1040px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one call to action per screen, in Signal Amber.",
+      "html": "<button class=\"ds-btn-primary\">View projects</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid transparent;border-radius:6px;background:var(--accent,#f0a43a);color:var(--on-accent,#0e0f11);font:500 .95rem/1 \"IBM Plex Sans\",system-ui,sans-serif;cursor:pointer;transition:background-color .2s ease,transform .1s ease}.ds-btn-primary:hover{background:var(--accent-hover,#f6b860)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action beside the primary, or Try again in error states.",
+      "html": "<button class=\"ds-btn-ghost\">Contact me</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line-strong,#5d6168);border-radius:6px;background:transparent;color:var(--text,#ecebe6);font:500 .95rem/1 \"IBM Plex Sans\",system-ui,sans-serif;cursor:pointer;transition:border-color .2s ease,background-color .2s ease}.ds-btn-ghost:hover{border-color:var(--text,#ecebe6)}.ds-btn-ghost:active{background:var(--surface,#16181b)}.ds-btn-ghost:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-button",
+      "description": "Sticky header: mono brand, dim links, amber underline on the current page, mono theme switch.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\">gheryyan<span>.</span>dev</a><a href=\"#\" aria-current=\"page\">Projects</a><a href=\"#\">Skills</a><a href=\"#\">Certificates</a><button class=\"ds-nav-btn\"><span class=\"ds-swatch\"></span>Light mode</button></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:28px;height:60px;padding:0 24px;border-bottom:1px solid var(--line,#26292d);background:var(--bg,#0e0f11);font:.92rem \"IBM Plex Sans\",system-ui,sans-serif}.ds-nav a{color:var(--dim,#a1a3a8);text-decoration:none;transition:color .2s}.ds-nav a:hover,.ds-nav a[aria-current=page]{color:var(--text,#ecebe6)}.ds-nav a[aria-current=page]{text-decoration:underline;text-decoration-color:var(--accent,#f0a43a);text-decoration-thickness:2px;text-underline-offset:8px}.ds-nav .ds-nav-brand{margin-right:auto;color:var(--text,#ecebe6);font:500 1rem \"IBM Plex Mono\",monospace}.ds-nav-brand span{color:var(--accent,#f0a43a)}.ds-nav a:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}.ds-nav-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line-strong,#5d6168);border-radius:6px;background:transparent;color:var(--text,#ecebe6);font:500 .8rem \"IBM Plex Mono\",monospace;cursor:pointer}.ds-nav-btn:hover{border-color:var(--text,#ecebe6)}.ds-nav-btn:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}.ds-swatch{width:12px;height:12px;border-radius:50%;border:1px solid var(--line-strong,#5d6168);background:#f3f3f0}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Static tech-stack label.",
+      "html": "<span class=\"ds-tag\">Laravel</span>",
+      "css": ".ds-tag{display:inline-block;padding:4px 9px;border:1px solid var(--line,#26292d);border-radius:3px;color:var(--dim,#a1a3a8);font:.78rem \"IBM Plex Mono\",monospace}"
+    },
+    {
+      "name": "Contact Chip",
+      "kind": "chip",
+      "refersTo": "contact-chip",
+      "description": "Compact centered contact link with a mono kind label.",
+      "html": "<a class=\"ds-contact\" href=\"#\"><span class=\"ds-contact-kind\">LinkedIn</span><span>linkedin.com/in/example</span><span class=\"ds-contact-go\" aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-contact{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border:1px solid var(--line,#26292d);border-radius:6px;color:var(--text,#ecebe6);text-decoration:none;font:.92rem \"IBM Plex Sans\",system-ui,sans-serif;transition:border-color .2s}.ds-contact:hover{border-color:var(--line-strong,#5d6168)}.ds-contact:active{background:var(--surface,#16181b)}.ds-contact:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}.ds-contact-kind{color:var(--dim,#a1a3a8);font:.75rem \"IBM Plex Mono\",monospace}.ds-contact-go{color:var(--dim,#a1a3a8);font-size:.85rem;transition:transform .25s cubic-bezier(.2,.7,.2,1)}.ds-contact:hover .ds-contact-go{color:var(--text,#ecebe6);transform:translate(2px,-2px)}"
+    },
+    {
+      "name": "Section Head",
+      "kind": "custom",
+      "description": "Signature motif: hairline rule, amber tick, two-digit mono index, title.",
+      "html": "<div class=\"ds-sec-head\"><span class=\"ds-sec-index\">01</span><h2>Selected projects</h2></div>",
+      "css": ".ds-sec-head{position:relative;display:flex;align-items:baseline;gap:16px;padding-top:18px;border-top:1px solid var(--line,#26292d)}.ds-sec-head::before{content:\"\";position:absolute;top:-1px;left:0;width:40px;height:2px;background:var(--accent,#f0a43a)}.ds-sec-index{color:var(--dim,#a1a3a8);font:.8rem \"IBM Plex Mono\",monospace}.ds-sec-head h2{margin:0;color:var(--text,#ecebe6);font:600 2rem/1.15 \"IBM Plex Sans\",system-ui,sans-serif;letter-spacing:-.01em}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "description": "Borderless card: framed 16:10 image, mono metadata, title, two-line summary.",
+      "html": "<a class=\"ds-pcard\" href=\"#\"><div class=\"ds-pcard-media\"></div><div class=\"ds-pcard-meta\">2025 / Backend</div><h3>Project title</h3><p>One or two lines of summary text about the project.</p></a>",
+      "css": ".ds-pcard{display:flex;flex-direction:column;gap:8px;max-width:360px;color:var(--text,#ecebe6);text-decoration:none;font-family:\"IBM Plex Sans\",system-ui,sans-serif}.ds-pcard-media{aspect-ratio:16/10;margin-bottom:8px;border:1px solid var(--line,#26292d);border-radius:6px;background:var(--surface,#16181b)}.ds-pcard-meta{color:var(--dim,#a1a3a8);font:.78rem \"IBM Plex Mono\",monospace}.ds-pcard h3{margin:0;font-size:1.3rem;font-weight:600;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;transition:text-decoration-color .2s}.ds-pcard:hover h3{text-decoration-color:currentColor}.ds-pcard p{margin:0;color:var(--dim,#a1a3a8);font-size:.95rem}.ds-pcard:focus-visible{outline:2px solid var(--text,#ecebe6);outline-offset:3px}"
+    },
+    {
+      "name": "Ruled Row",
+      "kind": "custom",
+      "description": "Certificate or skill entry: mono index, title, issuer, divider below.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-row-index\">01</span><div><h3>Certificate title</h3><p>Issuer name</p></div></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line,#26292d);font-family:\"IBM Plex Sans\",system-ui,sans-serif;color:var(--text,#ecebe6)}.ds-row-index{color:var(--dim,#a1a3a8);font:.85rem \"IBM Plex Mono\",monospace;padding-top:3px}.ds-row h3{margin:0;font-size:1.08rem;font-weight:600}.ds-row p{margin:4px 0 0;color:var(--dim,#a1a3a8);font:.8rem \"IBM Plex Mono\",monospace}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Log",
+    "overview": "The site reads like a working engineer's field log: every entry numbered, every line ruled, nothing written that the work cannot back up. Projects and certificates are the entries; the interface is the notebook that holds them in order. It is technical in its bones (hairline rules, two-digit indexes, monospaced metadata) and warm in its materials (bone instead of white, graphite instead of black, one amber signal).\n\nDensity is moderate and calm. Large type carries the focal point on each screen (the name on home, the page title elsewhere) and everything else steps back. Sections differ in composition on purpose: an asymmetric hero, one lead project over two supporting ones, ruled rows for skills and certificates, a compact centered close for contact, where the email address is the one large target. Inner pages end on a one-line ruled close (the contact question, the email, a link to all options) above the footer.\n\nRejected on purpose: the default AI portfolio look of indigo or cyan gradients, glowing cards, glass panels everywhere, pill badges, and floating shadows.",
+    "keyCharacteristics": [
+      "Graphite and bone neutrals with a single Signal Amber accent.",
+      "One type family, IBM Plex, with Mono reserved for small metadata.",
+      "Hairline rules with a short amber tick and a two-digit index on every section head.",
+      "Flat surfaces; depth comes from tone, never from shadow.",
+      "Light and dark themes, both first-class, following the system and switchable."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "Signal Amber appears only on the primary action, the current location and the motif tick. If amber marks a third thing on a screen, one of them is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Neutral Rule",
+        "body": "Never pure black (#000) or pure white (#fff) as a surface. Graphite and paper sit close to neutral with only a trace of warmth, so the two themes read as one system and the amber stays the only warm signal. Paper is stone, not cream or beige.",
+        "section": "colors"
+      },
+      {
+        "name": "The Margin Note Rule",
+        "body": "Mono is for metadata and short labels only. No heading larger than the tagline is ever set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "No uppercase labels with wide letter-spacing. Labels are sentence case and earn attention by position, not by shouting.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Nothing floats. If an element needs separation, give it a rule or a raised tone, never a shadow or a glow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Signal Amber to the primary action, the current location and the section tick (The One Signal Rule).",
+      "Do start every section with the rule, tick and two-digit index.",
+      "Do use Plex Mono with tabular figures for years, counts and indexes.",
+      "Do separate with hairlines (1px) and raised tones; keep corners at 3px or 6px.",
+      "Do verify both themes and every breakpoint; secondary text stays at 4.5:1 or better on page and raised surfaces.",
+      "Do stop all motion under `prefers-reduced-motion`; motion only marks arrival (hero name, section tick) or responds to input."
+    ],
+    "donts": [
+      "Don't use shadows, glows, glass panels (beyond the header) or gradients.",
+      "Don't use pill shapes, uppercase wide-tracked labels or monospace headings.",
+      "Don't add a second accent color or use amber for decoration.",
+      "Don't put arrows on every link: ↗ only for links that open a new tab, ← and → only for direction.",
+      "Don't use pure black or pure white surfaces."
+    ]
+  }
+}
